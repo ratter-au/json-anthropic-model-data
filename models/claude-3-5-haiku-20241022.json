@@ -1,0 +1,24 @@
+{
+  "id": "claude-3-5-haiku-20241022",
+  "name": "Claude 3.5 Haiku",
+  "capacity": {
+    "input": 200000,
+    "output": 8000
+  },
+  "dates": {
+    "reliable_knowledge": "2024-07-31",
+    "training_data": "2024-07-31",
+    "release": "2024-10-23",
+    "deprecation": "2025-12-19",
+    "retirement": "2025-02-19"
+  },
+  "price": {
+    "input": 0.0000008,
+    "output": 0.000004,
+    "cache_read": 0.00000008,
+    "cache_write": {
+      "5m": 0.000001,
+      "1h": 0.0000016
+    }
+  }
+}

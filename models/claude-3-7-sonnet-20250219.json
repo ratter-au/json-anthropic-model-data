@@ -1,0 +1,24 @@
+{
+  "id": "claude-3-7-sonnet-20250219",
+  "name": "Claude 3.7 Sonnet",
+  "capacity": {
+    "input": 200000,
+    "output": 64000
+  },
+  "dates": {
+    "reliable_knowledge": "2024-10-31",
+    "training_data": "2024-11-30",
+    "release": "2025-02-24",
+    "deprecation": "2025-10-28",
+    "retirement": "2026-02-19"
+  },
+  "price": {
+    "input": 0.000003,
+    "output": 0.000015,
+    "cache_read": 0.0000003,
+    "cache_write": {
+      "5m": 0.00000375,
+      "1h": 0.000006
+    }
+  }
+}

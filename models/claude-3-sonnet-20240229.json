@@ -1,0 +1,12 @@
+{
+  "id": "claude-3-sonnet-20240229",
+  "name": "Claude 3 Sonnet",
+  "capacity": {
+    "input": 200000
+  },
+  "dates": {
+    "release": "2024-03-04",
+    "deprecation": "2025-01-21",
+    "retirement": "2025-07-21"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "claude-1.0",
+  "name": "Claude 1.0",
+  "capacity": {
+    "input": 9000
+  },
+  "dates": {
+    "release": "2023-03-14",
+    "deprecation": "2024-09-04",
+    "retirement": "2024-11-06"
+  }
+}

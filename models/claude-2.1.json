@@ -1,0 +1,8 @@
+{
+  "id": "claude-2.1",
+  "name": "Claude 2.1",
+  "dates": {
+    "deprecation": "2025-01-21",
+    "retirement": "2025-07-21"
+  }
+}

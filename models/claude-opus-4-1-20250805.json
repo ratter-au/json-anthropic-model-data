@@ -1,0 +1,21 @@
+{
+  "id": "claude-opus-4-1-20250805",
+  "name": "Claude Opus 4.1",
+  "capacity": {
+    "input": 200000,
+    "output": 32000
+  },
+  "dates": {
+    "reliable_knowledge": "2025-01-31",
+    "training_data": "2025-03-31",
+    "release": "2025-08-05"
+  },
+  "price": {
+    "input": 0.000015,
+    "output": 0.000075,
+    "cache_read": {
+      "5m": 0.0000015
+    },
+    "cache_write": 0.00001875
+  }
+}
