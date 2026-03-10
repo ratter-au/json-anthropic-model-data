@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [ "id" ],
+  "properties": {
+    "id": {
+      "title": "Model ID",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "name": {
+      "title": "Display name",
+      "type": [ "null", "string" ],
+      "default": null,
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "aliases": {
+      "title": "Alternate model IDs",
+      "type": "array",
+      "default": [],
+      "maxItems": 32,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 255
+      }
+    },
+    "dates": {
+      "title": "Dates",
+      "type": "object",
+      "required": [],
+      "default": {
+        "reliable_knowledge": null,
+        "training_data": null,
+        "release": null,
+        "deprecation": null,
+        "retirement": null
+      },
+      "properties": {
+        "reliable_knowledge": {
+          "title": "Reliable knowledge cut-off date",
+          "type": [ "null", "string" ],
+          "default": null,
+          "format": "date"
+        },
+        "training_data": {
+          "title": "Training data cut-off date",
+          "type": [ "null", "string" ],
+          "default": null,
+          "format": "date"
+        },
+        "release": {
+          "title": "Release date",
+          "description": "Date on which the model was officially released",
+          "type": [ "null", "string" ],
+          "default": null,
+          "format": "date"
+        },
+        "deprecation": {
+          "title": "Deprecation date",
+          "description": "Date on which the model's deprecation was announced",
+          "type": [ "null", "string" ],
+          "default": null,
+          "format": "date"
+        },
+        "retirement": {
+          "title": "Retirement date",
+          "description": "Date at which the model will be retired from public access",
+          "type": [ "null", "string" ],
+          "default": null,
+          "format": "date"
+        },
+      }
+    },
+    "capacity": {
+      "title": "Capacity",
+      "description": "Information about the model's input & output capacity",
+      "type": "object",
+      "required": [],
+      "default": {
+        "input": null,
+        "output": null
+      },
+      "properties": {
+        "input": {
+          "title": "Input capacity",
+          "description": "Maximum number of input tokens in the model's context window",
+          "type": [ "null", "integer" ],
+          "default": null,
+          "minimum": 1
+        },
+        "output": {
+          "title": "Output capacity",
+          "description": "Maximum number of output tokens that can be generated for a single completion",
+          "type": [ "null", "integer" ],
+          "default": null,
+          "minimum": 1
+        }
+      }
+    },
+    "price": {
+      "title": "Price",
+      "type": "object",
+      "required": [],
+      "default": {
+        "input": null,
+        "output": null,
+        "cache_read": null,
+        "cache_write": {
+          "5m": null,
+          "1h": null
+        }
+      },
+      "properties": {
+        "input": {
+          "title": "Cost per uncached input token",
+          "type": [ "null", "number" ],
+          "default": null,
+          "minimum": 0,
+        },
+        "output": {
+          "title": "Cost per output token",
+          "type": [ "null", "number" ],
+          "default": null,
+          "minimum": 0,
+        },
+        "cache_read": {
+          "title": "Cost per input token read from cache",
+          "type": [ "null", "number" ],
+          "default": null,
+          "minimum": 0,
+        },
+        "cache_write": {
+          "title": "Cost per input token written to cache",
+          "type": "object",
+          "required": [],
+          "default": {
+            "5m": null,
+            "1h": null
+          },
+          "properties": {
+            "5m": {
+              "title": "Cost per input token written to 5-minute cache",
+              "type": [ "null", "number" ],
+              "default": null,
+              "minimum": 0
+            },
+            "1h": {
+              "title": "Cost per input token written to 1-hour cache",
+              "type": [ "null", "number" ],
+              "default": null,
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}
